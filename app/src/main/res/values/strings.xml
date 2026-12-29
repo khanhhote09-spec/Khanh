@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">YanHH3D</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_explore">Khám phá</string>
+    <string name="nav_library">Đã lưu</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Brand & Hero -->
+    <string name="brand_subtitle">Hoạt hình 3D Trung Quốc • Vietsub &amp; Thuyết minh</string>
+    <string name="hero_badge">KẾT NỐI TRỰC TIẾP</string>
+    <string name="hero_title">Rạp HH3D trong tầm tay</string>
+    <string name="hero_description">Xem mượt hơn với trình phát toàn màn hình, tự động chặn quảng cáo chuyển hướng và lưu tiến độ tập đang xem.</string>
+    <string name="action_open_site">Mở YanHH3D</string>
+    <string name="action_open_schedule">Lịch chiếu</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_open_browser">Mở trình duyệt web</string>
+    <string name="action_watch_now">Xem ngay</string>
+    <string name="action_view_all">Xem tất cả</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_saved">Đã lưu</string>
+    <string name="action_clear_all">Xóa tất cả</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_confirm">Xác nhận</string>
+    <string name="action_reset_default">Mặc định</string>
+    <string name="action_apply">Áp dụng</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_forward">Tiến tới</string>
+    <string name="action_reload">Tải lại</string>
+    <string name="action_fullscreen">Toàn màn hình</string>
+    <string name="action_share">Chia sẻ</string>
+    <string name="action_open_external">Mở bằng trình duyệt</string>
+
+    <!-- Home Sections -->
+    <string name="section_quick_access">Lối tắt chuyên mục</string>
+    <string name="section_continue_watching">Tiếp tục xem</string>
+    <string name="section_live_feed">Cập nhật từ %1$s</string>
+    <string name="section_recent_saved">Phim yêu thích</string>
+    <string name="section_history">Lịch sử xem gần đây</string>
+    <string name="feed_loading">Đang tải danh sách phim từ máy chủ…</string>
+    <string name="feed_fallback_title">Không thể tải tự động danh sách phim</string>
+    <string name="feed_fallback_desc">Trang %1$s có thể đang bật lớp bảo vệ truy cập hoặc mạng không ổn định. Bạn vẫn có thể xem trực tiếp ngay trong trình duyệt tích hợp.</string>
+    <string name="feed_empty_desc">Chưa nhận được danh sách phim từ trang chủ. Hãy mở trực tiếp trong trình duyệt tích hợp để xem đầy đủ.</string>
+
+    <!-- Categories -->
+    <string name="cat_home">Trang chủ</string>
+    <string name="cat_schedule">Lịch chiếu</string>
+    <string name="cat_completed">Hoàn thành</string>
+    <string name="cat_top">Top BXH</string>
+    <string name="cat_latest">Mới cập nhật</string>
+    <string name="cat_xianxia">Tiên Hiệp</string>
+
+    <!-- Search / Explore -->
+    <string name="search_hint">Tìm tên phim hoạt hình 3D…</string>
+    <string name="explore_title">Khám phá kho phim</string>
+    <string name="explore_subtitle">Tìm kiếm trực tiếp hoặc duyệt nhanh các chuyên mục trên %1$s</string>
+    <string name="explore_recent_searches">Tìm kiếm gần đây</string>
+    <string name="explore_browse_direct">Duyệt trực tiếp trên web</string>
+
+    <!-- Library -->
+    <string name="library_title">Tủ phim của bạn</string>
+    <string name="tab_bookmarks">Yêu thích</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="empty_bookmarks_title">Chưa có phim yêu thích</string>
+    <string name="empty_bookmarks_desc">Khi xem phim trong trình duyệt tích hợp, chạm biểu tượng trái tim để lưu nhanh vào tủ phim.</string>
+    <string name="empty_history_title">Chưa có lịch sử xem</string>
+    <string name="empty_history_desc">Các tập phim bạn mở sẽ tự động được ghi lại tại đây để bạn tiếp tục xem bất cứ lúc nào.</string>
+    <string name="clear_history_dialog_title">Xóa toàn bộ lịch sử?</string>
+    <string name="clear_history_dialog_desc">Thao tác này sẽ xóa toàn bộ danh sách các trang đã xem trên thiết bị. Danh sách yêu thích vẫn được giữ nguyên.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_domain_section">Tên miền nguồn phim</string>
+    <string name="settings_domain_label">Tên miền hoạt động</string>
+    <string name="settings_domain_desc">Nếu tên miền cũ bị đổi hoặc chặn, bạn có thể cập nhật tên miền mới của YanHH3D (ví dụ: yanhh3d.you).</string>
+    <string name="settings_domain_invalid">Vui lòng nhập tên miền hợp lệ (ví dụ: yanhh3d.you).</string>
+    <string name="settings_player_section">Trình phát &amp; Bảo vệ</string>
+    <string name="settings_block_popup_title">Chặn popup &amp; chuyển hướng lạ</string>
+    <string name="settings_block_popup_desc">Ngăn trang quảng cáo tự mở tab mới hoặc chuyển hướng sang tên miền không tin cậy.</string>
+    <string name="settings_desktop_ua_title">Chế độ giao diện máy tính</string>
+    <string name="settings_desktop_ua_desc">Hữu ích khi một số máy chủ phát video chỉ hoạt động tốt trên bản web máy tính.</string>
+    <string name="settings_auto_history_title">Tự động lưu lịch sử xem</string>
+    <string name="settings_auto_history_desc">Tự ghi nhận phim và tập bạn vừa mở để hiển thị ở mục Tiếp tục xem.</string>
+    <string name="settings_storage_section">Dữ liệu &amp; Quyền riêng tư</string>
+    <string name="settings_clear_cache_title">Xóa bộ nhớ đệm web &amp; cookies</string>
+    <string name="settings_clear_cache_desc">Giúp khắc phục lỗi không tải được trình phát video.</string>
+    <string name="settings_cache_cleared">Đã xóa bộ nhớ đệm trình duyệt tích hợp.</string>
+    <string name="settings_about_section">Thông tin ứng dụng</string>
+    <string name="settings_about_version">Phiên bản 1.0 • Dữ liệu lưu cục bộ trên máy</string>
+
+    <!-- Player / Browser -->
+    <string name="player_blocked_toast">Đã chặn chuyển hướng không an toàn</string>
+    <string name="player_bookmarked_toast">Đã thêm vào phim yêu thích</string>
+    <string name="player_unbookmarked_toast">Đã xóa khỏi phim yêu thích</string>
+    <string name="player_error_title">Không thể tải trang web</string>
+    <string name="player_error_desc">Kiểm tra kết nối mạng hoặc thử đổi sang tên miền dự phòng trong mục Cài đặt.</string>
+    <string name="player_ad_shield_on">Đang bật lá chắn popup</string>
+    <string name="player_ad_shield_off">Lá chắn popup đang tắt</string>
+    <string name="cd_brand_logo">Logo YanHH3D</string>
+    <string name="cd_hero_art">Minh họa tiên hiệp 3D</string>
+    <string name="cd_empty_art">Minh họa tủ phim trống</string>
+    <string name="cd_poster_image">Ảnh bìa phim</string>
+    <string name="cd_remove_item">Xóa mục này</string>
+    <string name="cd_search">Tìm kiếm</string>
+    <string name="cd_clear_search">Xóa từ khóa tìm kiếm</string>
+    <string name="cd_more_options">Tùy chọn khác</string>
+</resources>

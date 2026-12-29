@@ -1,0 +1,6 @@
+{
+  "name": "YanHH3D",
+  "description": "Ứng dụng xem phim hoạt hình 3D Trung Quốc từ yanhh3d.you với trình phát toàn màn hình, chặn popup và lưu lịch sử xem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
